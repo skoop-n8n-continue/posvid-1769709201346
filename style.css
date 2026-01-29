@@ -1,0 +1,371 @@
+/* ============================================
+   ZEN GARDEN DISPENSARY MENU - STYLES
+   ============================================ */
+
+/* CSS Variables - Zen Color Palette */
+:root {
+  --sage-green: #8B9D83;
+  --sage-light: #A8B89F;
+  --beige: #E8DCC4;
+  --beige-light: #D4C4A8;
+  --gold: #C9A961;
+  --gold-dark: #B8995C;
+  --white: #F5F3ED;
+  --gray: #4A5246;
+  --shadow-soft: rgba(0, 0, 0, 0.1);
+  --shadow-medium: rgba(0, 0, 0, 0.15);
+}
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background: var(--beige);
+  position: relative;
+}
+
+/* Scene Container */
+.scene {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ============================================
+   BACKGROUND LAYER
+   ============================================ */
+
+.background-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(1.05) contrast(0.95);
+}
+
+.water-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.zen-circle-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.zen-circle {
+  filter: blur(1px);
+}
+
+/* ============================================
+   PRODUCTS CONTAINER
+   ============================================ */
+
+.products-container {
+  position: absolute;
+  top: 150px;
+  left: 200px;
+  width: 1520px;
+  height: 830px;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+/* Product Card Styles */
+.product-card {
+  background: rgba(245, 243, 237, 0.95);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 32px var(--shadow-soft),
+              0 2px 8px var(--shadow-medium);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(139, 157, 131, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.product-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--sage-green), var(--gold), var(--sage-green));
+  opacity: 0.6;
+}
+
+.product-image-container {
+  width: 100%;
+  aspect-ratio: 1;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(139, 157, 131, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(1.05);
+}
+
+.product-name {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: var(--gray);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.product-category {
+  font-size: 0.85em;
+  color: var(--sage-green);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.product-details {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+  font-size: 0.9em;
+  color: var(--gray);
+}
+
+.product-thc,
+.product-cbd {
+  background: rgba(139, 157, 131, 0.15);
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.product-price {
+  font-size: 1.4em;
+  font-weight: 700;
+  color: var(--gold-dark);
+  margin-top: 8px;
+  text-shadow: 0 1px 2px var(--shadow-soft);
+}
+
+/* ============================================
+   GREENERY FRAME LAYER
+   ============================================ */
+
+.greenery-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.greenery-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  opacity: 0.9;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.15));
+}
+
+.greenery-left {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: auto;
+  object-fit: cover;
+  opacity: 0.9;
+  filter: drop-shadow(4px 0 12px rgba(0, 0, 0, 0.15));
+}
+
+.greenery-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: auto;
+  object-fit: cover;
+  opacity: 0.9;
+  filter: drop-shadow(-4px 0 12px rgba(0, 0, 0, 0.15));
+}
+
+/* ============================================
+   OVERLAY EFFECTS LAYER
+   ============================================ */
+
+.overlay-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 30;
+  pointer-events: none;
+}
+
+.light-particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.4;
+  mix-blend-mode: screen;
+}
+
+.ripples-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.water-ripples {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ripple-group-1 {
+  top: 25%;
+  left: 20%;
+}
+
+.ripple-group-2 {
+  bottom: 30%;
+  right: 25%;
+}
+
+/* ============================================
+   RESPONSIVE PRODUCT SIZING
+   ============================================ */
+
+/* Large (1-3 products) */
+.product-card.size-large {
+  width: 400px;
+  height: 500px;
+}
+
+.product-card.size-large .product-name {
+  font-size: 1.5em;
+}
+
+.product-card.size-large .product-price {
+  font-size: 1.6em;
+}
+
+/* Medium (4-6 products) */
+.product-card.size-medium {
+  width: 350px;
+  height: 450px;
+}
+
+.product-card.size-medium .product-name {
+  font-size: 1.3em;
+}
+
+.product-card.size-medium .product-price {
+  font-size: 1.5em;
+}
+
+/* Standard (7-12 products) */
+.product-card.size-standard {
+  width: 300px;
+  height: 400px;
+}
+
+/* Compact (13-20 products) */
+.product-card.size-compact {
+  width: 250px;
+  height: 350px;
+}
+
+.product-card.size-compact .product-name {
+  font-size: 1.1em;
+}
+
+.product-card.size-compact .product-price {
+  font-size: 1.3em;
+}
+
+.product-card.size-compact .product-details {
+  font-size: 0.85em;
+  gap: 10px;
+}
+
+/* Dense (20+ products) */
+.product-card.size-dense {
+  width: 220px;
+  height: 320px;
+  padding: 15px;
+}
+
+.product-card.size-dense .product-name {
+  font-size: 1em;
+}
+
+.product-card.size-dense .product-price {
+  font-size: 1.2em;
+}
+
+.product-card.size-dense .product-details {
+  font-size: 0.8em;
+  gap: 8px;
+}
+
+.product-card.size-dense .product-category {
+  font-size: 0.75em;
+}

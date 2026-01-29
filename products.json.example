@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "name": "Blue Dream",
+      "price": "$45.00",
+      "thc": "22%",
+      "cbd": "1%",
+      "category": "Hybrid",
+      "image_url": "https://via.placeholder.com/300x300/8B9D83/FFFFFF?text=Blue+Dream"
+    },
+    {
+      "name": "Granddaddy Purple",
+      "price": "$50.00",
+      "thc": "23%",
+      "cbd": "<1%",
+      "category": "Indica",
+      "image_url": "https://via.placeholder.com/300x300/C9A961/FFFFFF?text=GDP"
+    },
+    {
+      "name": "Sour Diesel",
+      "price": "$48.00",
+      "thc": "20%",
+      "cbd": "<1%",
+      "category": "Sativa",
+      "image_url": "https://via.placeholder.com/300x300/A8B89F/FFFFFF?text=Sour+Diesel"
+    },
+    {
+      "name": "OG Kush",
+      "price": "$52.00",
+      "thc": "24%",
+      "cbd": "1%",
+      "category": "Hybrid",
+      "image_url": "https://via.placeholder.com/300x300/E8DCC4/4A5246?text=OG+Kush"
+    },
+    {
+      "name": "Girl Scout Cookies",
+      "price": "$55.00",
+      "thc": "25%",
+      "cbd": "<1%",
+      "category": "Hybrid",
+      "image_url": "https://via.placeholder.com/300x300/B8995C/FFFFFF?text=GSC"
+    },
+    {
+      "name": "Pineapple Express",
+      "price": "$46.00",
+      "thc": "21%",
+      "cbd": "1%",
+      "category": "Hybrid",
+      "image_url": "https://via.placeholder.com/300x300/8B9D83/FFFFFF?text=Pineapple"
+    }
+  ]
+}

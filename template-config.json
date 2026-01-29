@@ -1,0 +1,53 @@
+{
+  "template_id": "zen-garden-dispensary-v1",
+  "name": "Zen Garden Dispensary Menu",
+  "version": "1.0.0",
+  "description": "Premium zen garden themed dispensary menu board with flowing water elements and botanical frames",
+  "theme": {
+    "style": "zen_garden_spa",
+    "mood": "calm_luxurious",
+    "color_palette": ["#8B9D83", "#E8DCC4", "#C9A961", "#F5F3ED", "#4A5246"]
+  },
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "aspect_ratio": "16:9",
+    "orientation": "landscape"
+  },
+  "assets": {
+    "background": "assets/background.jpg",
+    "overlays": [
+      "assets/water-overlay.png",
+      "assets/greenery-top.png",
+      "assets/greenery-left.png",
+      "assets/greenery-right.png",
+      "assets/light-particles.png"
+    ],
+    "svg": [
+      "assets/ripple.svg",
+      "assets/zen-circle.svg"
+    ]
+  },
+  "animation": {
+    "duration": 15,
+    "fps": 30,
+    "loop": true,
+    "uses_gsap": true,
+    "uses_plugins": ["DrawSVGPlugin"]
+  },
+  "capabilities": {
+    "min_products": 1,
+    "max_products": 25,
+    "dynamic_layout": true,
+    "responsive": true,
+    "product_data_source": "products.json"
+  },
+  "display_fields": [
+    "name",
+    "price",
+    "thc",
+    "cbd",
+    "category",
+    "image_url"
+  ]
+}
